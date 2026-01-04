@@ -1,0 +1,10 @@
+audios/
+videos/
+*.mp4
+*.mp3
+
+embeddings.joblib
+model.pkl
+prompt.txt
+response.txt
+__pycache__
